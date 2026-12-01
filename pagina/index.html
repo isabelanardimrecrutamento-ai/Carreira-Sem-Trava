@@ -245,6 +245,8 @@
   .duas-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .form-box .btn{width:100%;margin-top:6px;background:var(--musgo);color:var(--creme);border-color:var(--oliva)}
   .oculto{position:absolute;left:-9999px}
+  .erro-trava{color:#9a5b45;font-size:14px;font-weight:700}
+  .campo legend .opc{display:block;font-size:13px;margin-top:4px}
   @media (max-width:640px){.form-box{padding:28px 20px}.duas-col{grid-template-columns:1fr}}
 </style>
 </head>
@@ -517,7 +519,16 @@
         <label class="campo">Qual cargo e área você busca?
           <input type="text" name="cargo_area" required placeholder="Ex.: Analista de RH, área de Recursos Humanos"></label>
 
+        <fieldset class="campo"><legend>Qual é (ou era) o seu salário mensal? <span class="opc">Fica só entre nós. Me ajuda a entender o seu momento e a preparar você para negociar a próxima proposta.</span></legend>
+          <label class="op"><input type="radio" name="salario" value="Até R$ 2.000" required> Até R$ 2.000</label>
+          <label class="op"><input type="radio" name="salario" value="De R$ 2.000 a R$ 4.000"> De R$ 2.000 a R$ 4.000</label>
+          <label class="op"><input type="radio" name="salario" value="De R$ 4.000 a R$ 7.000"> De R$ 4.000 a R$ 7.000</label>
+          <label class="op"><input type="radio" name="salario" value="De R$ 7.000 a R$ 12.000"> De R$ 7.000 a R$ 12.000</label>
+          <label class="op"><input type="radio" name="salario" value="Acima de R$ 12.000"> Acima de R$ 12.000</label>
+        </fieldset>
+
         <fieldset class="campo"><legend>O que mais te trava hoje? <span class="opc">(pode marcar mais de um)</span></legend>
+          <p class="erro-trava" id="erro-trava" hidden>Marque pelo menos uma opção.</p>
           <label class="op"><input type="checkbox" name="trava[]" value="Currículo"> Currículo</label>
           <label class="op"><input type="checkbox" name="trava[]" value="LinkedIn"> LinkedIn</label>
           <label class="op"><input type="checkbox" name="trava[]" value="Entrevista"> Entrevista</label>
@@ -580,5 +591,16 @@
   <span>Tirar dúvida</span>
 </a>
 
+<script>
+  (function(){
+    var f=document.querySelector('form[name="aplicacao"]'); if(!f) return;
+    f.addEventListener('submit',function(e){
+      var marcados=f.querySelectorAll('input[name="trava[]"]:checked').length;
+      var erro=document.getElementById('erro-trava');
+      if(!marcados){ e.preventDefault(); erro.hidden=false; erro.scrollIntoView({behavior:'smooth',block:'center'}); }
+      else { erro.hidden=true; }
+    });
+  })();
+</script>
 </body>
 </html>
