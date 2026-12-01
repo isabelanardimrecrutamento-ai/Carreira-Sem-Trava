@@ -130,6 +130,11 @@ section.lado-dir { padding-left: 880px; justify-content: center; }
 .preco-box .parcela { font-family: 'Playfair Display', Georgia, serif; font-size: 140px; line-height: 1; color: var(--nude); margin-bottom: 20px; }
 .preco-box .total { font-size: 32px; color: var(--creme); }
 
+.precos { display: flex; flex-direction: row; align-items: center; gap: 40px; }
+.precos .preco-box { width: 640px; box-sizing: border-box; padding: 48px 40px; }
+.precos .parcela { font-size: 110px; }
+.ou { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 56px; color: var(--claro); }
+
 /* Custo de oportunidade */
 .barra { width: 1400px; height: 72px; border-radius: 16px; background: linear-gradient(90deg, #e6d5c0 0%, #6b7245 100%); }
 .barra-rotulos { width: 1400px; display: flex; flex-direction: row; justify-content: space-between; margin-top: 20px; }
