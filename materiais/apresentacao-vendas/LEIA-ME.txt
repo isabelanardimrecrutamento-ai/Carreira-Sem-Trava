@@ -1,0 +1,2 @@
+Apresentação de vendas (Slides no claude.ai): https://claude.ai/artifact/PNT6ZUN4sAiSHpwY4XqDxg
+Os arquivos em project/ são a fonte dos slides.
