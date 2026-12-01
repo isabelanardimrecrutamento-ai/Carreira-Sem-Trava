@@ -228,6 +228,24 @@
     .whats span{display:none}
     .whats{padding:14px}
   }
+
+  /* Formulário de aplicação */
+  .form-box{max-width:760px;margin:48px auto 0;background:var(--creme);color:var(--texto);border-radius:28px;padding:44px}
+  .form-box h3{font-size:30px;margin-bottom:6px}
+  .form-sub{color:var(--texto-suave);font-size:15px;margin-bottom:26px}
+  .form-box form{display:grid;gap:20px}
+  .campo{display:grid;gap:8px;font-weight:700;font-size:15px;border:0;padding:0;margin:0}
+  .campo legend{font-weight:700;font-size:15px;margin-bottom:8px;line-height:1.45}
+  .campo input[type=text],.campo input[type=tel],.campo input[type=email],.campo input[type=url],.campo select{font:inherit;font-weight:500;font-size:16px;padding:14px 16px;border:1px solid var(--linha);border-radius:12px;background:#fff;color:var(--texto);width:100%}
+  .campo input:focus,.campo select:focus{outline:2px solid var(--oliva);border-color:var(--oliva)}
+  .opc{font-weight:500;color:var(--texto-suave)}
+  .op{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px;padding:6px 0;cursor:pointer}
+  .op input{margin-top:3px;accent-color:#4b5233;width:18px;height:18px;flex:none}
+  .lgpd{font-size:13px;color:var(--texto-suave)}
+  .duas-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .form-box .btn{width:100%;margin-top:6px;background:var(--musgo);color:var(--creme);border-color:var(--oliva)}
+  .oculto{position:absolute;left:-9999px}
+  @media (max-width:640px){.form-box{padding:28px 20px}.duas-col{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -442,7 +460,7 @@
         <div class="de">à vista no Pix</div>
         <div class="por">R$ 1.497</div>
         <div class="parc">ou 10x de R$ 174 no cartão</div>
-        <a class="btn" href="https://wa.me/5511911741916?text=Oi%20Isabela!%20Quero%20aplicar%20para%20a%20Mentoria%20Carreira%20Sem%20Trava" target="_blank" rel="noopener">Quero aplicar para a mentoria</a>
+        <a class="btn" href="#formulario">Quero aplicar para a mentoria</a>
         <div class="seguro"><span>🔒 Pagamento seguro</span><span>💳 Pix ou cartão</span><span>💬 Conversa antes de fechar</span></div>
       </div>
     </div>
@@ -469,10 +487,62 @@
       <div class="passo"><div class="n">2</div><h3>Conversa comigo</h3><p>Em até 48h te chamo para uma conversa de 20 minutos e vemos juntos se a mentoria faz sentido para você.</p></div>
       <div class="passo"><div class="n">3</div><h3>Comece a mentoria</h3><p>Fazendo sentido, você garante sua vaga e já recebe o Guia de Boas-Vindas para começar.</p></div>
     </div>
-    <div class="centro" style="margin-top:40px">
-      <!-- Quando o formulário estiver pronto, troque o link de aplicação (wa.me…Quero%20aplicar) pelo link do formulário -->
-      <a class="btn btn-nude" href="https://wa.me/5511911741916?text=Oi%20Isabela!%20Quero%20aplicar%20para%20a%20Mentoria%20Carreira%20Sem%20Trava" target="_blank" rel="noopener">Preencher minha aplicação</a>
-      <p class="micro" style="color:rgba(246,239,230,.6)">R$ 1.497 à vista no Pix ou 10x de R$ 174 no cartão</p>
+    <div class="form-box" id="formulario">
+      <h3>Sua aplicação</h3>
+      <p class="form-sub">Leva 3 minutos. Quero entender o seu momento para ver se a mentoria faz sentido pra você.</p>
+      <form name="aplicacao" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="aplicacao">
+        <p class="oculto"><label>Não preencha: <input name="bot-field"></label></p>
+
+        <label class="campo">Nome completo
+          <input type="text" name="nome" required autocomplete="name"></label>
+
+        <div class="duas-col">
+          <label class="campo">WhatsApp com DDD
+            <input type="tel" name="whatsapp" required placeholder="(11) 90000-0000" autocomplete="tel"></label>
+          <label class="campo">E-mail
+            <input type="email" name="email" required autocomplete="email"></label>
+        </div>
+
+        <label class="campo"><span>Link do seu LinkedIn <span class="opc">(opcional)</span></span>
+          <input type="url" name="linkedin" placeholder="https://www.linkedin.com/in/..."></label>
+
+        <fieldset class="campo"><legend>Hoje você está:</legend>
+          <label class="op"><input type="radio" name="situacao" value="Desempregado(a)" required> Desempregado(a)</label>
+          <label class="op"><input type="radio" name="situacao" value="Empregado(a), quero mudar de empresa"> Empregado(a), mas quero mudar de empresa</label>
+          <label class="op"><input type="radio" name="situacao" value="Empregado(a), quero mudar de área"> Empregado(a), mas quero mudar de área</label>
+        </fieldset>
+
+        <label class="campo">Há quanto tempo você está buscando uma nova vaga?
+          <select name="tempo_busca" required>
+            <option value="">Selecione</option>
+            <option>Menos de 1 mês</option><option>De 1 a 3 meses</option><option>De 3 a 6 meses</option><option>De 6 meses a 1 ano</option><option>Mais de 1 ano</option>
+          </select></label>
+
+        <label class="campo">Qual cargo e área você busca?
+          <input type="text" name="cargo_area" required placeholder="Ex.: Analista de RH, área de Recursos Humanos"></label>
+
+        <fieldset class="campo"><legend>O que mais te trava hoje? <span class="opc">(pode marcar mais de um)</span></legend>
+          <label class="op"><input type="checkbox" name="trava[]" value="Currículo"> Currículo</label>
+          <label class="op"><input type="checkbox" name="trava[]" value="LinkedIn"> LinkedIn</label>
+          <label class="op"><input type="checkbox" name="trava[]" value="Entrevista"> Entrevista</label>
+          <label class="op"><input type="checkbox" name="trava[]" value="Organização e constância"> Organização e constância na busca</label>
+          <label class="op"><input type="checkbox" name="trava[]" value="Confiança"> Confiança</label>
+        </fieldset>
+
+        <label class="campo">Quantos currículos você enviou no último mês? E quantas entrevistas teve?
+          <input type="text" name="curriculos_entrevistas" required placeholder="Ex.: uns 40 currículos e 1 entrevista"></label>
+
+        <fieldset class="campo"><legend>A mentoria custa R$ 1.497 à vista no Pix ou 10x de R$ 174 no cartão. Se fizer sentido na nossa conversa, você está em condições de investir agora?</legend>
+          <label class="op"><input type="radio" name="investimento" value="Sim, à vista" required> Sim, à vista</label>
+          <label class="op"><input type="radio" name="investimento" value="Sim, parcelado"> Sim, parcelado</label>
+          <label class="op"><input type="radio" name="investimento" value="Não neste momento"> Não neste momento</label>
+        </fieldset>
+
+        <label class="op lgpd"><input type="checkbox" name="consentimento" value="Sim" required> Concordo que meus dados sejam usados apenas para que a Isabela entre em contato comigo sobre a mentoria, conforme a LGPD.</label>
+
+        <button class="btn btn-nude" type="submit">Enviar minha aplicação</button>
+      </form>
     </div>
   </div>
 </section>
@@ -499,7 +569,7 @@
     <span class="divisor">Carreira Sem Trava</span>
     <h2>Seu próximo emprego pode começar com um recrutador te chamando.</h2>
     <p style="color:rgba(246,239,230,.8);margin-bottom:32px">Pare de correr atrás de vaga e comece a ser encontrado.</p>
-    <a class="btn btn-nude" href="https://wa.me/5511911741916?text=Oi%20Isabela!%20Quero%20aplicar%20para%20a%20Mentoria%20Carreira%20Sem%20Trava" target="_blank" rel="noopener">Quero aplicar para a mentoria</a>
+    <a class="btn btn-nude" href="#formulario">Quero aplicar para a mentoria</a>
     <p class="micro">🔒 Garantia de acompanhamento: +1 mês, sem custo</p>
   </div>
 </section>
