@@ -15,6 +15,7 @@ Material do Funnel Squad para a Mentoria Carreira Sem Trava.
 | 09-escada.md | Escada de produtos (entrada, alicerce, acompanhamento) |
 | 10-estrutura-mentoria.md | Estrutura da mentoria: Ponto A/B, jornada, onboarding, guias |
 | 11-calendario-perpetuo.md | Calendário perpétuo de 30 dias (LinkedIn + Instagram) |
+| 12-checklist-notion.md | Checklist semanal para importar no Notion |
 | materiais/ | Materiais da mentoria: Guia de Boas-Vindas (PDF + HTML) e Planilha de Candidaturas e Métricas (.xlsx) |
 | conteudo/ | Conteúdos prontos (carrosséis com slides em PNG, legendas e posts para o LinkedIn) |
 | pagina/ | Página de vendas (index.html + fotos) |
