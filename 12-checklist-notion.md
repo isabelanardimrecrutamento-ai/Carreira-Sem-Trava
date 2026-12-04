@@ -7,6 +7,135 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 
 ---
 
+## 📌 TAREFAS PENDENTES
+
+> 🔴 **Urgente:** fazer esta semana · 🟡 **Importante:** próximas 2 semanas · 🟢 **Quando der**
+> Cada tarefa grande está quebrada em passos pequenos. Faça um passo por vez.
+
+### 🔴 1. Responder a lead que disse "ainda estou pensando"
+- [ ] Reler as anotações da reunião com ela (10 min)
+- [ ] Anotar em 3 linhas: a dor dela, o que ela quer e o que pode estar travando a decisão (dinheiro, momento, confiança, dúvida) (15 min)
+- [ ] Mandar para o Claude a mensagem dela + essas 3 linhas e pedir a estratégia de resposta (5 min)
+- [ ] Ler a sugestão e escolher o caminho (10 min)
+- [ ] Ajustar a mensagem com o seu jeito de falar (10 min)
+- [ ] Enviar a mensagem (2 min)
+- [ ] Atualizar o CRM: status "Follow-up", próximo passo e data (5 min)
+
+### 🔴 2. Chamar no WhatsApp a lead que pediu as informações por lá
+- [ ] Cadastrar no CRM: status "Novo lead", origem LinkedIn (5 min)
+- [ ] Pedir ao Claude a mensagem de abertura, com 2 ou 3 perguntas sobre o momento dela antes de mandar as informações (5 min)
+- [ ] Ajustar e enviar a mensagem (10 min)
+- [ ] Quando ela responder: pedir ao Claude a resposta com base no que ela contou (5 min)
+- [ ] Enviar a apresentação da mentoria em PDF + um áudio curto seu (15 min)
+- [ ] Atualizar o CRM com o próximo passo e a data (5 min)
+
+### 🔴 3. Montar o CRM no Notion
+- [ ] Importar o arquivo CRM-Leads-Carreira-Sem-Trava.csv (5 min)
+- [ ] Ajustar o tipo das colunas, seguindo o passo a passo (15 min)
+- [ ] Criar a visão "📋 Funil" (quadro por status) (5 min)
+- [ ] Criar a visão "🔥 Para hoje" (5 min)
+- [ ] Criar as visões "📅 Agenda" e "✅ Fechados" (10 min)
+- [ ] Apagar as 2 linhas de exemplo (1 min)
+- [ ] Cadastrar o Guilherme como "Fechou" (5 min)
+- [ ] Cadastrar as 2 leads das tarefas 1 e 2 (10 min)
+- [ ] Cadastrar as outras 4 pessoas das reuniões que não fecharam (15 min)
+
+### 🔴 4. Guilherme (mentorado novo) · confirmar o que já foi feito
+- [ ] Contrato assinado pelos dois (2 min)
+- [ ] Boas-vindas + Guia de Boas-Vindas enviados (5 min)
+- [ ] Sessão 1 agendada (5 min)
+- [ ] Analisar o briefing dele (30 min)
+- [ ] Analisar o currículo dele (30 min)
+- [ ] Analisar o LinkedIn dele (30 min)
+- [ ] Analisar as 3 vagas que ele mandou (30 min)
+
+### 🟡 5. LinkedIn · responder os comentários do post "Minha história" (19 comentários)
+- [ ] Abrir o post e copiar todos os comentários (10 min)
+- [ ] Mandar para o Claude e pedir as respostas (5 min)
+- [ ] Revisar as respostas (15 min)
+- [ ] Responder os comentários 1 a 10 (15 min)
+- [ ] Responder os comentários 11 a 19 (15 min)
+- [ ] Mandar direct para quem contou uma dor real (5 min por pessoa)
+- [ ] Cadastrar no CRM quem respondeu o direct (5 min)
+
+### 🟡 6. LinkedIn · responder os comentários do post de entrevista (12 comentários)
+- [ ] Abrir o post e copiar todos os comentários (10 min)
+- [ ] Mandar para o Claude e pedir as respostas (5 min)
+- [ ] Revisar e responder os 12 comentários (30 min)
+- [ ] Anotar as 3 perguntas de entrevista mais citadas (10 min)
+- [ ] Mandar direct para quem contou uma dor real (5 min por pessoa)
+
+### 🟡 7. TikTok · responder os comentários de "Sinais de que você foi reprovado" (117 comentários)
+> Não precisa responder todos. Priorize quem conta uma dor real ou faz uma pergunta. Limite: 20 min por dia.
+- [ ] Ler os comentários e marcar os que têm pergunta ou dor real (20 min)
+- [ ] Copiar os marcados e pedir ao Claude as respostas (5 min)
+- [ ] Responder o lote 1 (20 min)
+- [ ] Responder o lote 2 (20 min)
+- [ ] Responder o lote 3 (20 min)
+- [ ] Anotar as perguntas que se repetem (viram ideias de conteúdo) (10 min)
+- [ ] Ver o perfil de quem parece interessado e chamar no direct só quem tem perfil de cliente (15 min)
+
+### 🟡 8. TikTok · responder os comentários de "A vaga não vai para o mais qualificado" (38 comentários)
+- [ ] Ler e marcar os que têm pergunta ou dor real (10 min)
+- [ ] Pedir ao Claude as respostas (5 min)
+- [ ] Responder os comentários marcados (20 min)
+
+### 🟡 9. Post "Respondi as perguntas de entrevista mais pedidas" (promessa do post de 103 mil)
+- [ ] Mandar para o Claude as 3 perguntas mais citadas (5 min)
+- [ ] Revisar o texto (15 min)
+- [ ] Publicar no LinkedIn e marcar quem perguntou nos comentários (15 min)
+- [ ] Responder os comentários na primeira hora (20 min)
+
+### 🟡 10. Reativar as outras 4 pessoas das reuniões que não fecharam
+- [ ] Listar o nome de cada uma e o que ela disse na reunião (15 min)
+- [ ] Mandar a lista para o Claude e pedir uma mensagem para cada uma (5 min)
+- [ ] Ajustar e enviar as mensagens 1 e 2 (15 min)
+- [ ] Ajustar e enviar as mensagens 3 e 4 (15 min)
+- [ ] Atualizar o CRM com o próximo passo de cada uma (10 min)
+
+### 🟡 11. Depoimentos novos (Lúcio e a cliente do treinamento de entrevista)
+- [ ] Achar o depoimento escrito do Lúcio e tirar print (5 min)
+- [ ] Achar a mensagem da cliente do treinamento de entrevista e tirar print (5 min)
+- [ ] Pedir autorização aos dois para usar (com nome ou anônimo) (5 min)
+- [ ] Guardar os prints numa pasta "Depoimentos" no celular e no computador (5 min)
+- [ ] Borrar o que eles pedirem (nome, foto, empresa) (10 min)
+- [ ] Mandar os prints para o Claude incluir no destaque "Resultados", na página de vendas e na apresentação (5 min)
+
+**Onde usar:** destaque "Resultados" (semana 2) · post de prova no LinkedIn (semana 2) · página de vendas · apresentação de vendas.
+> O do Lúcio é uma prova forte: ele conseguiu emprego **só com o seu conteúdo gratuito**. Rende um post: *"Ele nunca foi meu mentorado. E mesmo assim…"*
+
+### 🟡 12. Reels "Mentiras que você deve contar na entrevista, parte 2"
+- [ ] Pedir ao Claude o roteiro com 3 novas "mentiras" (5 min)
+- [ ] Ler o roteiro em voz alta e ajustar (15 min)
+- [ ] Preparar o cenário e a roupa das duas personagens (15 min)
+- [ ] Gravar as cenas da recrutadora (20 min)
+- [ ] Gravar as cenas do candidato (resposta errada e certa) (20 min)
+- [ ] Editar o vídeo, parte 1 (20 min)
+- [ ] Editar o vídeo, parte 2, e colocar legenda na tela (20 min)
+- [ ] Escrever a legenda e publicar no Instagram (10 min)
+- [ ] Publicar no TikTok (5 min)
+- [ ] Publicar no LinkedIn (10 min)
+- [ ] Responder os comentários na primeira hora nas 3 redes (30 min)
+
+### 🟢 13. Material "5 perguntas que mais reprovam na entrevista" (para o "Comenta ENTREVISTA")
+- [ ] Pedir ao Claude o material em PDF (5 min)
+- [ ] Revisar o conteúdo (20 min)
+- [ ] Guardar o PDF no celular para mandar no direct (2 min)
+- [ ] Usar o CTA "Comenta ENTREVISTA" no próximo post de entrevista (2 min)
+
+### 🟢 14. Reaproveitar o que viralizou
+- [ ] Pedir ao Claude o carrossel do post de 103 mil para o Instagram (5 min)
+- [ ] Revisar e publicar o carrossel (20 min)
+- [ ] Pedir ao Claude o texto do "Mentiras" (parte 1) para o LinkedIn (5 min)
+- [ ] Revisar e publicar no LinkedIn (15 min)
+- [ ] Pedir ao Claude a parte 2 de "Sinais de que você foi reprovado: o que fazer depois" (5 min)
+
+### 🟢 15. Importar este checklist no Notion
+- [ ] Importar o arquivo (Importar → Texto e Markdown) (5 min)
+- [ ] Criar o botão de modelo com a "Rotina fixa" (10 min)
+
+---
+
 ## 🔁 ROTINA FIXA (repete toda semana)
 
 ### Domingo · Planejar a semana
@@ -26,6 +155,10 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 - [ ] Cadastrar no CRM quem entrou em contato hoje (5 min)
 - [ ] Chamar no WhatsApp quem aplicou (até 24h depois) (5 min por pessoa)
 - [ ] Abrir a visão "🔥 Para hoje" do CRM e fazer os follow-ups do dia (10 min)
+
+### TikTok (terça e quinta, junto com o Instagram)
+- [ ] Publicar no TikTok o mesmo reels do Instagram (5 min)
+- [ ] Responder os comentários mais relevantes do TikTok (máximo 15 min)
 
 ### Cada post de LinkedIn (seg, qua e sex)
 - [ ] Copiar o texto revisado no domingo (2 min)
