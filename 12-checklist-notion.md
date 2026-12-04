@@ -49,6 +49,33 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 
 ---
 
+## 🛠️ ARRUMAR O PERFIL (uma vez só, até a semana 2)
+
+> Antes de chamar gente para o perfil, ele precisa "vender sozinho". Os textos de tudo isso já existem no `07-genesis.md`: é só me pedir cada um quando for fazer.
+
+### Instagram
+- [ ] Nome: "Isabela Nardim | Recolocação e LinkedIn"
+- [ ] Bio nova (Gênesis) + link **isabelanardim.com.br**
+- [ ] Capas dos destaques (preto, nude e musgo)
+- [ ] Destaque **Comece aqui** (semana 1)
+- [ ] Destaque **Mentoria** (semana 2)
+- [ ] Destaque **Resultados** (semana 2)
+- [ ] Destaque **Currículo?** (semana 3)
+- [ ] Destaque **Análises** (semana 4)
+- [ ] Post fixado 1: **Minha história** (semana 1)
+- [ ] Post fixado 2: **A Mentoria** (semana 2)
+- [ ] Post fixado 3: **Quem é a Isabela?** (semana 3)
+
+### LinkedIn
+- [ ] Título novo (Gênesis)
+- [ ] Banner: "Pare de correr atrás de vaga. Seja encontrado."
+- [ ] Seção "Sobre" nova (Gênesis)
+- [ ] Seção **Em destaque**: 1) link isabelanardim.com.br 2) post de depoimentos 3) post "mais currículo ≠ mais chance"
+- [ ] **Post fixado:** o post da sua história (o que gerou os 5 interessados)
+- [ ] Modo criador ligado, com os tópicos #carreira #recolocação #linkedin
+
+---
+
 ## 📅 ESTRATÉGIA DE CADA SEMANA
 
 > O tema de cada post eu peço ao Claude durante a semana. Aqui fica só a estratégia: tipo, contexto, objetivo e CTA.
@@ -62,12 +89,14 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 | Dia | Canal | Formato | 3Is | Objetivo | CTA |
 |---|---|---|---|---|---|
 | Seg 07 | LinkedIn | Texto | Isca | Bastidor de recrutadora que gere comentários | "Comenta EU" |
-| Ter 08 | Instagram | Carrossel | Isca | Alcance e salvamentos (carrossel 01 já pronto) | Salvar e enviar |
+| Ter 08 | Instagram | Carrossel **→ FIXAR** | Influência | Post fixado 1: **Minha história** (carrossel 02 já pronto) | Seguir + link na bio |
 | Qua 09 | LinkedIn | Texto | Influência | Quebrar uma crença do Lucas | Pergunta nos comentários |
-| Qui 10 | Instagram | Stories | Influência | Análise de LinkedIn ao vivo (gera directs) | Mandar o link no direct |
+| Qui 10 | Instagram | Stories **→ DESTAQUE** | Influência | Destaque **Comece aqui**: sua apresentação em 7 stories | Link na bio |
 | Sex 11 | LinkedIn | Texto | Influência | Dica prática que mostre autoridade | "Me chama no direct" |
 
 - [ ] Ação comercial: chamar no direct todo mundo que comentou "EU"
+- [ ] Perfil: bio nova, link do site e capas dos destaques
+- [ ] LinkedIn: título, banner, Sobre, Em destaque e post fixado
 
 ### SEMANA 2 · 14 a 20/12 · PICO DE VENDAS
 **Objetivo da semana:** vender. Mostrar provas e apresentar a mentoria.
@@ -76,9 +105,9 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 | Dia | Canal | Formato | 3Is | Objetivo | CTA |
 |---|---|---|---|---|---|
 | Seg 14 | LinkedIn | Texto + print | Impulso | Prova: caso de um mentorado | Link da aplicação |
-| Ter 15 | Instagram | Carrossel | Influência | Mostrar o método (as 4 travas) | Link na bio |
+| Ter 15 | Instagram | Carrossel **→ FIXAR** | Impulso | Post fixado 2: **A Mentoria** (7 slides) | Link na bio |
 | Qua 16 | LinkedIn | Texto | Impulso | Apresentar a mentoria (para quem é, como funciona) | Link da aplicação |
-| Qui 17 | Instagram | Post + stories | Impulso | Venda direta nos stories | Link na bio |
+| Qui 17 | Instagram | Stories **→ 2 DESTAQUES** | Impulso | Destaque **Mentoria** (6 stories de venda) + destaque **Resultados** (prints com a sua frase) | Link na bio |
 | Sex 18 | LinkedIn | Texto + print | Impulso | Prova: antes e depois de um mentorado | Link da aplicação |
 
 - [ ] Ação comercial: pedir indicações para ex-mentorados e contatos
@@ -91,10 +120,10 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 | Dia | Canal | Formato | 3Is | Objetivo | CTA |
 |---|---|---|---|---|---|
 | Seg 21 | LinkedIn | Texto | Isca | Quebrar a crença "ninguém contrata em dezembro" | Salvar |
-| Ter 22 | Instagram | Carrossel | Influência | Conexão: sua história (carrossel 02 já pronto) | Seguir |
+| Ter 22 | Instagram | Carrossel **→ FIXAR** | Influência | Post fixado 3: **Quem é a Isabela?** (6 slides: quem sou, em que ajudo, do que discordo, no que acredito) | Seguir |
 | Qua 23 | LinkedIn | Texto | Influência | Bastidor de recrutadora | Pergunta nos comentários |
 | Qui 24 e Sex 25 | — | Folga | — | — | — |
-| Sáb 26 | Instagram | Reels | Isca | Dica rápida de LinkedIn para 2027 | Salvar |
+| Sáb 26 | Instagram | Reels + stories **→ DESTAQUE** | Isca | Reels: dica rápida de LinkedIn para 2027 · Stories: destaque **Currículo?** (quebra de crença em 7 stories) | Salvar |
 
 - [ ] Ação comercial: montar a lista de quem demonstrou interesse no mês
 
@@ -108,6 +137,7 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 | Ter 29 | Instagram | Carrossel | Impulso | Plano de 90 dias para se recolocar | Link na bio |
 | Ter 29 | LinkedIn | Texto + print | Impulso | Prova: depoimento de mentorado | Link da aplicação |
 | Qui 31 e Sex 01 | — | Folga | — | — | — |
+| Qua 30 | Instagram | Stories **→ DESTAQUE** | Influência | Destaque **Análises**: análise de LinkedIn ao vivo de um seguidor | Mandar o link no direct |
 | Sáb 02 | Instagram | Stories | Impulso | Agenda de janeiro aberta | Link / direct |
 | Dom 03 | LinkedIn | Texto | Impulso | Convite final para aplicar | Link da aplicação |
 
@@ -119,4 +149,5 @@ Meta do mês: **4 mentorias** · Por semana: **1 venda · 3 a 4 conversas · 5 a
 ## ✅ FECHAMENTO DO MÊS
 - [ ] Somar as métricas das 4 semanas
 - [ ] Ver quais posts trouxeram mais aplicações
-- [ ] Pedir ao Claude o calendário do próximo mês com base nisso
+- [ ] Conferir se os 3 posts fixados e os 5 destaques estão no perfil
+- [ ] Pedir ao Claude o calendário do próximo mês com base nisso (o carrossel 01 "Mais currículo ≠ mais chance" e o "4 travas" ficam para o próximo mês)

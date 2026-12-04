@@ -42,10 +42,10 @@ Legenda: **🟢 PRONTO** = já criamos · **3Is** = Isca (atrai) / Influência (
 | Dia | Canal | Formato | 3Is | Tema | CTA |
 |---|---|---|---|---|---|
 | **Seg 07** | LinkedIn | Texto | Isca | **"O que o recrutador vê nos primeiros 6 segundos do seu perfil"** (bastidor de recrutadora: foto, título, Sobre) | "Comenta EU que eu olho o seu título" |
-| **Ter 08** | Instagram | Carrossel | Isca | **Mais currículo ≠ mais chance** 🟢 (carrossel 01) | Salvar e enviar |
+| **Ter 08** | Instagram | Carrossel **→ fixar** | Influência | **Post fixado 1: Minha história** 🟢 (carrossel 02) | Seguir + link na bio |
 | **Qua 09** | LinkedIn | Texto | Influência | **"Você não precisa de QI (quem indica) quando o recrutador vem até você"** (quebra de crença) | "Me conta: você acha que só entra quem tem indicação?" |
 | Qui 10 | LinkedIn *(opcional)* | Enquete | Isca | **"O que mais te trava hoje?"** Currículo / LinkedIn / Entrevista / Organização | Responder nos comentários |
-| **Qui 10** | Instagram | Stories (sequência) | Influência | **Análise de LinkedIn ao vivo** (roteiro do Destaque 05 do Gênesis, `07`) | Mandar o link do LinkedIn no direct |
+| **Qui 10** | Instagram | Stories **→ destaque** | Influência | **Destaque "Comece aqui"**: sua apresentação em 7 stories (Destaque 01 do Gênesis, `07`) | Link na bio |
 | **Sex 11** | LinkedIn | Texto | Influência | **"Fale de resultado, não de tarefa"**: 3 exemplos de antes/depois de experiências no currículo | "Quer que eu olhe o seu? Me chama no direct" |
 
 ### SEMANA 2 · Pico de vendas
@@ -53,10 +53,10 @@ Legenda: **🟢 PRONTO** = já criamos · **3Is** = Isca (atrai) / Influência (
 | Dia | Canal | Formato | 3Is | Tema | CTA |
 |---|---|---|---|---|---|
 | **Seg 14** | LinkedIn | Texto + print | Impulso | **Caso real: "recolocação em 12 dias"** (o que a pessoa mudou: LinkedIn + candidaturas organizadas) | Link da aplicação |
-| **Ter 15** | Instagram | Carrossel | Influência | **"4 travas que te deixam invisível (e como destravar)"** (roteiro no criativo 6 do `08`) | Link na bio |
+| **Ter 15** | Instagram | Carrossel **→ fixar** | Impulso | **Post fixado 2: A Mentoria** (Post 03 do Gênesis, 7 slides) | Link na bio |
 | **Qua 16** | LinkedIn | Texto | Impulso | **"Como funciona a Mentoria Carreira Sem Trava"**: para quem é, os 4 pilares, as 12 semanas | "Aplique pelo link no comentário" |
 | Qui 17 | LinkedIn *(opcional)* | Texto | Influência | **Bastidor: "o dia em que eu, recrutadora, fui buscar candidato direto no LinkedIn"** | — |
-| **Qui 17** | Instagram | Post único + stories | Impulso | **Post da mentoria** (Post 03 do Gênesis) + 3 dias de stories de venda (Destaque "Mentoria") | Link na bio |
+| **Qui 17** | Instagram | Stories **→ 2 destaques** | Impulso | **Destaque "Mentoria"** (6 stories de venda) + **destaque "Resultados"** (prints de depoimentos com a sua frase) | Link na bio |
 | **Sex 18** | LinkedIn | Texto + print | Impulso | **"Do 'ninguém me responde' para 'não sei qual proposta escolher'"** (depoimento das 2 propostas) | Link da aplicação |
 
 ### SEMANA 3 · Conteúdo estratégico (Natal)
@@ -64,10 +64,10 @@ Legenda: **🟢 PRONTO** = já criamos · **3Is** = Isca (atrai) / Influência (
 | Dia | Canal | Formato | 3Is | Tema | CTA |
 |---|---|---|---|---|---|
 | **Seg 21** | LinkedIn | Texto | Isca | **"'Ninguém contrata em dezembro': o que eu via como recrutadora"** (vagas de janeiro abrem agora; quem se prepara em dezembro sai na frente) | "Salva para lembrar" |
-| **Ter 22** | Instagram | Carrossel | Influência | **Minha história** 🟢 (carrossel 02, versão com fotos) | Seguir + link na bio |
+| **Ter 22** | Instagram | Carrossel **→ fixar** | Influência | **Post fixado 3: Quem é a Isabela?** (Post 01 do Gênesis, 6 slides) | Seguir |
 | **Qua 23** | LinkedIn | Texto | Influência | **"O que acontece com o seu currículo depois que você clica em 'candidatar'"** (o caminho até o recrutador, passo a passo) | — |
 | Qui 24 e Sex 25 | — | **Folga de Natal** | — | Só stories leves, se quiser | — |
-| **Sáb 26** | Instagram | Reels | Isca | **"3 ajustes no LinkedIn para fazer antes de 2027"** (roteiro do criativo 3 do `08`) | Salvar |
+| **Sáb 26** | Instagram | Reels + stories **→ destaque** | Isca | Reels **"3 ajustes no LinkedIn para fazer antes de 2027"** (criativo 3 do `08`) + **destaque "Currículo?"** (7 stories de quebra de crença) | Salvar |
 
 ### SEMANA 4 · Pico de vendas "Emprego novo em 2027"
 
@@ -76,10 +76,28 @@ Legenda: **🟢 PRONTO** = já criamos · **3Is** = Isca (atrai) / Influência (
 | **Seg 28** | LinkedIn | Texto | Impulso | **"Se a sua meta de 2027 é um emprego novo, não comece mandando currículo"** + o plano em 4 passos (os pilares) | "Aplique: estou montando a agenda de janeiro" |
 | **Ter 29** | Instagram | Carrossel | Impulso | **"Seu plano de 90 dias para se recolocar em 2027"** (mês 1 currículo + LinkedIn, mês 2 busca, mês 3 entrevista) | Link na bio |
 | **Ter 29** | LinkedIn | Texto + print | Impulso | **Depoimento: "as oportunidades vieram pelo LinkedIn"** | Link da aplicação |
+| **Qua 30** | Instagram | Stories **→ destaque** | Influência | **Destaque "Análises"**: análise de LinkedIn ao vivo de um seguidor (Destaque 05 do Gênesis) | Mandar o link no direct |
 | Qua 30 | LinkedIn *(opcional)* | Texto | Influência | **"O que aprendi em 6 anos do outro lado da mesa"**: 5 lições | — |
 | Qui 31 e Sex 01 | — | **Folga de Ano Novo** | — | — | — |
 | **Sáb 02** | Instagram | Stories (sequência) | Impulso | **"Agenda de janeiro aberta"**: como funciona + depoimento + link | Link / direct |
 | **Dom 03** | LinkedIn | Texto | Impulso | **"Começa amanhã: a primeira semana útil de 2027"** (convite final para aplicar) | Link da aplicação |
+
+---
+
+## PERFIL: DESTAQUES E POSTS FIXADOS
+
+**Por que entram já no começo do mês:** quem chega pelo seu post no LinkedIn, ou por indicação, olha o Instagram antes de aplicar. O perfil precisa estar pronto para "vender sozinho" até a semana 2, que é o primeiro pico de vendas.
+
+| Semana | Instagram | LinkedIn |
+|---|---|---|
+| **1** | Post fixado **Minha história** · Destaque **Comece aqui** · bio nova + link do site | Título, banner, Sobre, **Em destaque** e **post fixado** (o post da sua história) |
+| **2** | Post fixado **A Mentoria** · Destaques **Mentoria** e **Resultados** | — |
+| **3** | Post fixado **Quem é a Isabela?** · Destaque **Currículo?** | — |
+| **4** | Destaque **Análises** | — |
+
+Todos os textos estão no `07-genesis.md`. Fixe os 3 posts na ordem: **Quem é a Isabela** (1º) · **Minha história** (2º) · **A Mentoria** (3º).
+
+> O carrossel 01 ("Mais currículo ≠ mais chance") e o "4 travas" saíram deste mês para dar lugar aos posts fixados. Eles entram no próximo calendário.
 
 ---
 
@@ -116,7 +134,8 @@ Legenda: **🟢 PRONTO** = já criamos · **3Is** = Isca (atrai) / Influência (
 ## PEÇAS QUE AINDA PRECISAM SER CRIADAS
 
 - [ ] 13 textos de LinkedIn (os que não têm 🟢)
-- [ ] Carrossel "4 travas" (semana 2)
+- [ ] Post fixado "A Mentoria" (semana 2) e "Quem é a Isabela?" (semana 3)
+- [ ] Stories dos 5 destaques + capas dos destaques
 - [ ] Carrossel "Plano de 90 dias" (semana 4)
 - [ ] Reels "3 ajustes antes de 2027" (roteiro pronto no `08`, falta gravar)
 - [ ] Stories da análise de LinkedIn e da agenda de janeiro
