@@ -15,9 +15,9 @@
 
 ```
 GRÁTIS            ENTRADA               MEIO                  TOPO
-Conteúdo     →    Checklist do     →    Consultoria      →    Mentoria
-de entrevista     Recrutador            Destrava              Carreira Sem Trava
-e LinkedIn        R$ 97                 R$ 697                R$ 1.497 à vista
+Conteúdo +   →    Checklist do     →    Consultoria      →    Mentoria
+isca "Você        Recrutador            Destrava              Carreira Sem Trava
+está invisível?"  R$ 97                 R$ 697                R$ 1.497 à vista
                   (documento)           (3 encontros          ou 10x de R$ 174
                                         ao vivo)              (3 meses)
      │                 │                     │                     │
@@ -32,11 +32,21 @@ e LinkedIn        R$ 97                 R$ 697                R$ 1.497 à vista
 
 ---
 
-### 🆓 GRÁTIS · Conteúdo e iscas
-- Posts e reels de **entrevista** (o seu tema mais forte) e de LinkedIn
+### 🆓 GRÁTIS · Conteúdo + isca
+**Conteúdo**
+- Posts e reels de **entrevista** (o seu tema mais forte, para alcance) e de currículo e LinkedIn
 - **Análise de LinkedIn ao vivo** nos stories
-- **"Comenta ENTREVISTA"** → PDF "5 perguntas que mais reprovam" no direct
-- **Objetivo:** atrair, provar autoridade e gerar conversa no direct
+
+**Isca gratuita: Teste "Seu currículo e seu LinkedIn estão invisíveis?"** · palavra: **INVISÍVEL**
+- **Formato:** PDF de 1 a 2 páginas com **10 perguntas de sim ou não** (ex.: *"Seu título do LinkedIn tem o cargo que você busca?"*, *"Seu currículo mostra resultados com números?"*)
+- **Resultado:** a pessoa conta os "não" e vê em quantos pontos está invisível
+- **Última página:** *"Quer saber exatamente como ajustar cada ponto? Conheça o Checklist do Recrutador."* (link de compra)
+- **Por que esta isca:** é do **começo da jornada**. A própria pessoa descobre o problema, e isso prepara a compra do Checklist.
+- **Como entregar:** por enquanto, manualmente no direct para quem comentar **INVISÍVEL**. No futuro, dá para automatizar (ex.: ManyChat).
+- **Nos posts de entrevista,** troque o CTA para levar ao teste:
+  > *"Mas antes de passar na entrevista, você precisa ser chamado. Quer saber se o seu currículo e o seu LinkedIn estão te deixando invisível? Comenta INVISÍVEL que eu te mando o teste."*
+
+**Caminho:** post → "Comenta INVISÍVEL" → teste no direct → conversa → Checklist do Recrutador → Consultoria Destrava → Mentoria
 
 ### 🟢 ENTRADA · Checklist do Recrutador · R$ 97
 *O que um recrutador confere no seu currículo e no seu LinkedIn (e como ajustar)*
@@ -112,7 +122,7 @@ e LinkedIn        R$ 97                 R$ 697                R$ 1.497 à vista
 1. **Já:** continuar vendendo a Mentoria Carreira Sem Trava.
 2. **Este mês:** colocar a **Consultoria Destrava** e a **Simulação de Entrevista** na reunião comercial, como alternativas.
 3. **Próximas semanas:** criar o **Checklist do Recrutador** e colocar à venda numa plataforma de produto digital.
-4. **Este mês:** criar o PDF "5 perguntas que mais reprovam" (isca do "Comenta ENTREVISTA").
+4. **Este mês:** criar o PDF do teste **"Você está invisível?"** (isca do "Comenta INVISÍVEL").
 5. **Quando tiver 3 a 5 mentorados:** subir o preço da mentoria.
 6. **Mais para frente:** transformar a Consultoria Destrava em turma em grupo e, depois, em curso gravado.
 
