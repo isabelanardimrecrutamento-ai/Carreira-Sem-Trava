@@ -1,120 +1,110 @@
-# ESCADA DE PRODUTOS — Carreira Sem Trava
+# ESCADA DE PRODUTOS — Carreira Sem Trava (versão 2 · dezembro/2026)
 
-### Dados Base
-- **MNP:** M: Carreira e trabalho | N: Recolocação profissional | P: Parar de correr atrás de vaga e ser encontrado pelos recrutadores (visão de ex-recrutadora)
-- **Cliente Perfeito:** "Lucas", de 25 a 40 anos, desempregado sem retorno ou empregado e insatisfeito (ver 01)
-- **Método:** Carreira Sem Trava, com 4 pilares: Currículo Aprovado · LinkedIn Ímã · Busca Estratégica · Entrevista Aprovada (ver 02)
-- **PUV:** "O Método Carreira Sem Trava ajuda profissionais que querem se recolocar a sair do 'ignorado' e começar a receber abordagens de recrutadores e convites para entrevista, mesmo que já tenham mandado dezenas de currículos sem retorno." (ver 04)
+> Atualizada com a realidade de hoje: só produtos **ao vivo** (gravados ficam para depois), o tema **entrevista** como o que mais atrai, e os serviços que você **já vendeu**.
 
-> **Premissas** (corrija se alguma estiver errada):
-> - O único produto que existe hoje é a Mentoria Individual (Turma Fundadora, 10 vagas, R$ 1.497).
-> - A capacidade atual é de cerca de 10 mentorados individuais ao mesmo tempo.
-> - O público tem muita gente sem dinheiro agora ("estou desempregado"), então a escada precisa de degraus baratos de verdade.
+### Dados base
+- **Cliente perfeito:** "Lucas", de 25 a 40 anos, desempregado sem retorno ou empregado e insatisfeito
+- **Método:** Carreira Sem Trava (Currículo Aprovado · LinkedIn Ímã · Busca Estratégica · Entrevista Aprovada)
+- **Promessa:** parar de correr atrás de vaga e ser encontrado, chamado e aprovado
+- **Prova de demanda:** conteúdos de entrevista com 91 mil, 100 mil+ e 103 mil visualizações; post da sua história gerou 5 reuniões
 
 ---
 
-### Funil Tríade (atração, gratuito)
-- **Tipo:** conteúdo orgânico + análise de LinkedIn ao vivo + aula gratuita
-- **Objetivo:** atrair o Lucas, provar autoridade e gerar lista de interessados
-- **Formato:**
-  - LinkedIn: 3 posts por semana (história, dica prática e prova), como no 07
-  - Instagram: "Análise de LinkedIn" nos stories a cada 2 ou 3 semanas (Destaque 05 do 07)
-  - Depois da Fase 1: aula gratuita *"Por que seu currículo é ignorado (e o que os recrutadores fazem de verdade)"*, com pitch do Produto de Entrada e da Mentoria
-
----
-
-### DEGRAU 1 · Produto de Entrada
-
-**Principal: Kit LinkedIn Ímã**
-- **Tipo:** mini curso gravado + ferramentas (checklist, templates, prompts)
-- **Promessa:** *"Reestruture seu LinkedIn em 1 hora e comece a aparecer nas buscas dos recrutadores ainda nesta semana."*
-- **Preço:** R$ 97 (perpétuo)
-- **Formato de entrega:**
-  - Aula gravada de 60 min: como o recrutador busca e como o algoritmo decide quem aparece
-  - Checklist LinkedIn em 1 Hora (o mesmo quick win da mentoria)
-  - Templates de título, "Sobre" e experiências com resultado
-  - Templates de mensagem para recrutadores e para pedidos de conexão
-  - Prompts de IA para adaptar o currículo a cada vaga
-- **Modelo:** perpétuo (anúncio → página → checkout)
-- **Por que este:** ele entrega o Pilar 2, que é o seu resultado mais forte (você mesma recebe abordagens e os depoimentos falam do LinkedIn). O cliente sente resultado rápido (mais visualizações de perfil) e percebe que o resto (currículo, busca e entrevista) também precisa de ajuda. Isso puxa a mentoria.
-
-**Order bump (R$ 37 a R$ 47): Planilha de Candidaturas e Métricas**
-Já existe (Bônus 2 da oferta) e custa zero para entregar.
-
-**Upsell (R$ 297): Revisão Expressa de LinkedIn**
-- Você grava um vídeo de 15 a 20 min analisando o perfil do cliente, com os ajustes apontados.
-- O valor é **abatido na mentoria** se ele entrar em até 30 dias, como já estava previsto no 05.
-- É a ponte natural para a conversa de venda da mentoria, e cada revisão vira uma "análise" de prova social (com autorização).
-
----
-
-### DEGRAU 2 · Produto de Alicerce (Fase 3: não criar agora)
-- **Nome:** Programa Carreira Sem Trava
-- **Tipo:** curso gravado + encontros ao vivo mensais
-- **Promessa:** *"O método completo de uma ex-recrutadora para sair da Busca Invisível: currículo, LinkedIn, busca e entrevista, no seu ritmo."*
-- **Preço:** R$ 797 (12x de ~R$ 80)
-- **Formato de entrega:** 4 módulos, um por pilar, gravados a partir das sessões da mentoria em grupo, com Planos de 30 dias, planilha e roteiro de entrevista
-- **Diferenciais:** comunidade de pessoas em recolocação, 1 encontro ao vivo por mês para tirar dúvidas e um mural de vitórias ("recebi a primeira abordagem!")
-- **Regra:** só um produto de Alicerce. Não crie outro.
-
----
-
-### DEGRAU 3 · Produtos de Acompanhamento
-
-**A) Mentoria Individual Carreira Sem Trava (já existe, Fase 1)**
-- **Tipo:** mentoria individual
-- **Promessa:** abordagens de recrutadores e convites para entrevista, rumo à recolocação (05)
-- **Preço:** R$ 1.497 (Fundadora) → R$ 1.997 (depois de 5 a 10 cases) → R$ 2.497 (com prazo validado)
-- **Formato:** 5 sessões de 50 min + WhatsApp + planos de 30 dias + simulação gravada
-- **Duração:** 3 meses
-- **Capacidade:** 10 por vez
-- **Papel na escada:** o topo e o produto mais personalizado. Ela valida o método e gera os cases.
-
-**B) Mentoria em Grupo Carreira Sem Trava (Fase 2: depois de validar a individual)**
-- **Tipo:** mentoria em grupo
-- **Promessa:** a mesma da individual, com o grupo como motor de constância
-- **Preço:** R$ 997 a R$ 1.297 (12x)
-- **Formato:** 8 encontros semanais ao vivo de 90 min (2 por pilar) + 1 sessão individual de currículo + grupo no WhatsApp + hot seats de LinkedIn e simulação de entrevista em grupo
-- **Duração:** 8 semanas
-- **Capacidade:** de 10 a 15 por turma
-- **Por que vale:** atende quem não paga a individual, multiplica seu tempo (1 encontro serve 15 pessoas) e as gravações viram o Produto de Alicerce depois.
-
----
-
-### Visualização da Escada
+## A ESCADA
 
 ```
-GRÁTIS            ENTRADA           ALICERCE          ACOMPANHAMENTO
-Posts, análises → Kit LinkedIn  →   Programa CST  →   Mentoria em Grupo → Mentoria Individual
-de LinkedIn,      Ímã R$ 97         R$ 797            R$ 997–1.297        R$ 1.497 → 2.497
-aula gratuita     (+ bump R$ 47     (Fase 3)          (Fase 2)            (Fase 1: já existe)
-                  + Revisão R$ 297)
-   │                 │                 │                 │                   │
-   └ Atrai e prova   └ Resultado       └ Método          └ Método +          └ Personalização
-     autoridade        rápido (Pilar 2)  completo          grupo e constância  máxima
+GRÁTIS                    ENTRADA                  MEIO                       TOPO
+Conteúdo de entrevista →  Consultoria de      →    Método CST em         →    Mentoria Individual
+e LinkedIn, análise       Entrevista               3 Encontros                Carreira Sem Trava
+de LinkedIn ao vivo,      R$ 297                   R$ 697                     R$ 1.497 à vista
+"Comenta ENTREVISTA"      (1 sessão)               (3 sessões)                ou 10x de R$ 174
+                                                                              (3 meses)
+     │                         │                        │                          │
+     └ Atrai e prova           └ Resolve uma dor        └ Ensina o método          └ Faz junto, com
+       autoridade                urgente, rápido          inteiro, em pouco          acompanhamento
+                                                          tempo                      e personalização máxima
 ```
 
-Mesmo conhecimento em todos os degraus. Muda só o nível de personalização, de acesso e de profundidade.
+**Mesmo conhecimento em todos os degraus.** O que muda é a profundidade, o tempo junto e a personalização.
 
 ---
 
-### Plano de Implementação
+### 🆓 GRÁTIS · Conteúdo e iscas
+- Posts e reels de **entrevista** (o seu tema mais forte) e de LinkedIn
+- **Análise de LinkedIn ao vivo** nos stories
+- **"Comenta ENTREVISTA"** → PDF "5 perguntas que mais reprovam" no direct
+- **Objetivo:** atrair, provar autoridade e gerar conversa no direct
 
-**Fase atual:** você tem 1 produto de Acompanhamento (a individual), que está sendo validado.
+### 🟢 ENTRADA · Consultoria de Entrevista · R$ 297 *(sugestão de preço)*
+- **Para quem:** quem já está sendo chamado para entrevista e é reprovado, ou tem uma entrevista marcada
+- **Promessa:** *"Chegue na sua próxima entrevista sabendo exatamente o que responder"*
+- **Formato:** 1 sessão individual de 60 a 75 min, online
+  - simulação com as perguntas mais comuns da vaga
+  - feedback na hora
+  - roteiro escrito com as suas respostas no método STAR (situação, ação, resultado)
+- **Por que este é o degrau de entrada:**
+  - é o tema que mais viraliza no seu conteúdo
+  - tem **urgência** (a pessoa tem uma entrevista marcada), então decide rápido
+  - você **já vendeu** esse serviço e já tem um caso de aprovação
+- **Ponte para cima:** *"Se você entrar no Método CST ou na Mentoria em até 30 dias, eu abato os R$ 297."*
 
-**Próximo passo:** criar o **Kit LinkedIn Ímã (R$ 97)** com `/fs-entrada`. Ele resolve a objeção "estou sem dinheiro" (quem não pode pagar a mentoria hoje compra o kit em vez de sumir) e gera lista de compradores para a mentoria.
+### 🟡 MEIO · Método CST em 3 Encontros · R$ 697 *(você já vendeu)*
+- **Para quem:** quem quer aprender o método inteiro, mas não precisa (ou não pode pagar) 3 meses de acompanhamento
+- **Promessa:** *"Em 3 encontros, você sai com currículo, LinkedIn e entrevista prontos para ser encontrado"*
+- **Formato:** 3 sessões individuais de 60 a 90 min, online
+  - Encontro 1: Currículo Aprovado + cargo-alvo
+  - Encontro 2: LinkedIn Ímã + Busca Estratégica
+  - Encontro 3: Entrevista Aprovada (com simulação)
+  - Sem WhatsApp de suporte contínuo e sem planos de 30 dias acompanhados (essa é a diferença para a mentoria)
+- **Ponte para cima:** *"Quer que eu te acompanhe aplicando? Abato os R$ 697 na mentoria em até 30 dias."*
+- **No futuro:** este é o produto ideal para virar **turma em grupo** (até 8 pessoas) ou **curso gravado**. Grave os encontros (com autorização) desde já.
 
-**Cronograma sugerido**
-- **Semanas 1–2:** vender a Turma Fundadora (página + criativos + aplicação). Começar a registrar as métricas de cada mentorado (início, 1ª abordagem, 1ª entrevista, proposta).
-- **Semanas 3–4:** gravar o Kit LinkedIn Ímã (aula de 60 min + checklist + templates + prompts), colocar no checkout com order bump e upsell da Revisão Expressa e conectar ao funil (quem responde "não neste momento" na aplicação recebe o kit).
-- **Mês 2:** Kit no perpétuo com anúncios (criativos 3 e 7 do 08 já servem para ele). Primeiras aulas gratuitas com pitch do Kit e da Mentoria.
-- **Mês 3:** fim da 1ª turma individual: coletar depoimentos e dados de prazo, subir o preço da individual para R$ 1.997 e estruturar a Mentoria em Grupo com `/fs-produto` (formato "Mentoria em grupo").
-- **Mês 4–5:** 1ª turma em grupo, gravando todas as sessões.
-- **Mês 6+:** editar as gravações para formar o Programa CST (Alicerce) e escalar.
+### 🔴 TOPO · Mentoria Individual Carreira Sem Trava · R$ 1.497 ou 10x de R$ 174
+- **Para quem:** quem quer ser acompanhado de perto até a recolocação
+- **Formato:** 3 meses · 5 sessões individuais · WhatsApp · planos de 30 dias · check-ins a cada 15 dias · garantia de acompanhamento
+- **Diferencial em relação ao meio:** você faz **junto** e acompanha a **execução**, não só ensina
 
 ---
 
-### Sobre a ordem `/fs-metodo` → `/fs-produto` → `/fs-oferta` → `/fs-preco`
-- **Método:** já existe (02, Método CST com 4 pilares). Não precisa refazer.
-- **Oferta e preço da individual:** já existem (05). Não precisa refazer.
-- **Quando rodar de novo:** use `/fs-produto` → `/fs-oferta` → `/fs-preco` para a **Mentoria em Grupo**, no mês 3, quando já houver cases da individual. Para o degrau de agora, o caminho é `/fs-entrada`.
+## COMO UM DEGRAU PUXA O OUTRO
+
+| Situação do lead | Ofereça | Por quê |
+|---|---|---|
+| Tem entrevista marcada / é reprovado em entrevista | **Consultoria de Entrevista** | Dor urgente, decisão rápida |
+| Não é chamado para nada e diz "não tenho dinheiro para a mentoria" | **Método CST em 3 Encontros** | Método completo por menos da metade |
+| Está perdido, desanimado, precisa de constância e de alguém junto | **Mentoria Individual** | Acompanhamento é o que resolve |
+| Ainda não está pronto para comprar | Conteúdo + análise de LinkedIn | Continuar nutrindo |
+
+**Regra do abatimento:** o valor do degrau de baixo é abatido no de cima se a pessoa subir em até 30 dias. Isso facilita a decisão e faz o produto de entrada "puxar" a mentoria.
+
+**Na reunião comercial:** apresente **primeiro a mentoria**. Se a pessoa disser que não pode, ofereça o **Método CST em 3 Encontros**. Se a dor for só entrevista, a **Consultoria**. Assim você não perde a venda nem "desce" o preço sem motivo.
+
+> Isso pode ajudar com as 5 reuniões que não fecharam: para quem disse "estou pensando" por causa de dinheiro, o Método CST em 3 Encontros ou a Consultoria são um próximo passo possível.
+
+---
+
+## CAPACIDADE (para você decidir com calma)
+
+Tempo estimado por cliente:
+
+| Produto | Seu tempo por cliente |
+|---|---|
+| Consultoria de Entrevista | ~2h (sessão + preparação + roteiro) |
+| Método CST em 3 Encontros | ~5h (sessões + preparação) |
+| Mentoria Individual | ~8h em 3 meses (~40 min por semana) |
+
+**Como calcular:** quantas horas por semana você quer dedicar aos seus clientes, descontando o freela da PD Carreiras e o conteúdo?
+- Exemplo com **8h por semana**: cerca de 6 mentorados + 2 consultorias por semana.
+- **Sugestão para começar:** limite de **6 mentorados ao mesmo tempo**. Revise depois do primeiro mês, com base no tempo real que o Guilherme te tomar.
+
+---
+
+## PRÓXIMOS PASSOS (em ordem)
+
+1. **Já:** continuar vendendo a Mentoria Individual (topo).
+2. **Este mês:** colocar a **Consultoria de Entrevista** e o **Método CST em 3 Encontros** na sua reunião comercial, como alternativas.
+3. **Este mês:** criar o PDF "5 perguntas que mais reprovam" (isca do "Comenta ENTREVISTA"), que leva para a Consultoria.
+4. **Quando tiver 3 a 5 mentorados:** subir o preço da mentoria.
+5. **Mais para frente:** transformar o Método CST em **turma em grupo** e depois em **curso gravado**.
+
+> ⚠️ **PD Carreiras:** os clientes atendidos pelo seu freela são clientes da PD Carreiras. Não ofereça seus produtos para eles e confira o seu contrato com a empresa sobre exclusividade ou concorrência.
